@@ -1,0 +1,3 @@
+"""
+DevCopilot Agent — Frontend Package
+"""
